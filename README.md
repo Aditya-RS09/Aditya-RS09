@@ -1,10 +1,6 @@
 <img width="100%" alt="Header banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00d9ff&height=220&section=header&text=Aditya%20Tiwari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20(MERN)&descAlignY=55&descSize=18&descColor=ffffff" />
 
 <p align="center">
-  <img width="120" height="120" style="border-radius:50%" alt="Aditya Tiwari" src="https://github.com/Aditya-RS09.png" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+(MERN);Turning+ideas+into+deployed+products;B.Tech+CSE+%40+Presidency+University;Always+learning%2C+always+building" alt="Typing SVG" />
 </p>
 
