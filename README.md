@@ -76,12 +76,12 @@ An IoT-based early warning system built as Project Coordinator, leading a 3-memb
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aditya-RS09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-RS09&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" alt="Aditya's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Aditya-RS09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" />
+  <img height="165" alt="Aditya's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-RS09&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-RS09&theme=tokyonight&hide_border=true" />
+  <img alt="Aditya's Streak Stats" src="https://streak-stats.demolab.com/?user=Aditya-RS09&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
