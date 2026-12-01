@@ -1,7 +1,7 @@
 <img width="100%" alt="Header banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00d9ff&height=220&section=header&text=Aditya%20Tiwari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20(MERN)&descAlignY=55&descSize=18&descColor=ffffff" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+(MERN);Turning+ideas+into+deployed+products;B.Tech+CSE+%40+Presidency+University;Always+learning%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Full-Stack+Web+Developer+(MERN);Turning+ideas+into+deployed+products;B.Tech+CSE+%40+Presidency+University;Always+learning%2C+always+building" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -26,6 +26,34 @@
 - 🌱 Currently sharpening **DSA** and exploring **AI/ML fundamentals**
 - 📍 Based in Bengaluru, India
 - ⚡ Fun fact: I once found and fixed an exposed DB credential in my own project — security matters, even in side projects
+
+---
+
+### 🔴 Live Activity
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aditya-RS09&color=00d9ff&style=flat-square&label=Profile+Views" />
+  <img src="https://img.shields.io/github/last-commit/Aditya-RS09/zerodha-clone?style=flat-square&color=00d9ff&label=Last+commit+(zerodha-clone)" />
+</p>
+
+#### ⏱️ Coding time this week (WakaTime)
+
+<!--START_SECTION:waka-->
+```text
+Waiting for the first WakaTime sync...
+```
+<!--END_SECTION:waka-->
+
+#### 📌 Recent GitHub activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+#### 🧩 DSA progress (LeetCode)
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+</p>
 
 ---
 
@@ -88,6 +116,15 @@ An IoT-based early warning system built as Project Coordinator, leading a 3-memb
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-RS09&theme=tokyo-night&hide_border=true" />
 </p>
 
+#### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aditya-RS09/Aditya-RS09/output/github-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Aditya-RS09/Aditya-RS09/output/github-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ### 🤝 Let's Connect
@@ -99,9 +136,5 @@ An IoT-based early warning system built as Project Coordinator, leading a 3-memb
 </p>
 
 <p align="center"><i>Open to Full-Stack / Frontend Developer roles and internships 🚀</i></p>
-
-<p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Aditya-RS09&color=00d9ff&style=flat-square&label=Profile+Views" />
-</p>
 
 <img width="100%" alt="Footer banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,100:0072ff&height=100&section=footer" />
